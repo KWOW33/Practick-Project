@@ -1,0 +1,54 @@
+{
+  "materials": [
+    {
+      "name": "Finish_0",
+      "texture": "0.png",
+      "metallic": 0,
+      "smoothness": 0.3999999761581421,
+      "scale": [
+        1,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Finish_1",
+      "texture": "1.png",
+      "metallic": 0,
+      "smoothness": 0.550000011920929,
+      "scale": [
+        1,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Finish_2",
+      "texture": "2.png",
+      "metallic": 0.5,
+      "smoothness": 0.550000011920929,
+      "scale": [
+        1,
+        1
+      ],
+      "offset": [
+        0,
+        0
+      ]
+    }
+  ],
+  "groups": [
+    "Body"
+  ],
+  "bedPivot": [
+    0,
+    1.285,
+    -4.145
+  ]
+}

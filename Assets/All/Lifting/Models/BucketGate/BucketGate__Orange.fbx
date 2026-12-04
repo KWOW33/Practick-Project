@@ -1,0 +1,78 @@
+; FBX 7.4.0 project file
+FBXHeaderExtension: {
+ FBXHeaderVersion: 1003
+ FBXVersion: 7400
+ Creator: "MonolithSite"
+}
+GlobalSettings: {
+ Version: 1000
+ Properties70: {
+  P: "UpAxis", "int", "Integer", "",1
+  P: "UpAxisSign", "int", "Integer", "",1
+  P: "FrontAxis", "int", "Integer", "",2
+  P: "FrontAxisSign", "int", "Integer", "",-1
+  P: "CoordAxis", "int", "Integer", "",0
+  P: "CoordAxisSign", "int", "Integer", "",1
+  P: "UnitScaleFactor", "double", "Number", "",1
+ }
+}
+Documents: {
+ Count: 1
+ Document: 100, "Scene", "Scene" { RootNode: 0 }
+}
+Definitions: {
+ Version: 100
+ Count: 3
+ ObjectType: "Geometry" { Count: 1 }
+ ObjectType: "Model" { Count: 1 }
+ ObjectType: "Material" { Count: 1 }
+}
+Objects: {
+ Geometry: 101, "Geometry::BucketGate", "Mesh" {
+  GeometryVersion: 124
+  Vertices: *48 { a: -45.0,-5.0,-45.0,45.0,-5.0,-45.0,45.0,5.0,-45.0,-45.0,5.0,-45.0,-45.0,-5.0,45.0,45.0,-5.0,45.0,45.0,5.0,45.0,-45.0,5.0,45.0,37.5,-3.0,-3.0,72.5,-3.0,-3.0,72.5,3.0,-3.0,37.5,3.0,-3.0,37.5,-3.0,3.0,72.5,-3.0,3.0,72.5,3.0,3.0,37.5,3.0,3.0 }
+  PolygonVertexIndex: *48 { a: 0,3,2,-2,4,5,6,-8,0,4,7,-4,1,2,6,-6,0,1,5,-5,3,7,6,-3,8,11,10,-10,12,13,14,-16,8,12,15,-12,9,10,14,-14,8,9,13,-13,11,15,14,-11 }
+  LayerElementUV: 0 {
+   Version: 101
+   Name: "UVMap"
+   MappingInformationType: "ByPolygonVertex"
+   ReferenceInformationType: "Direct"
+   UV: *96 { a: 0,0,1,0,1,1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1,1,0,1,0,0,1,0,1,1,0,1 }
+  }
+  LayerElementMaterial: 0 {
+   Version: 101
+   Name: ""
+   MappingInformationType: "AllSame"
+   ReferenceInformationType: "IndexToDirect"
+   Materials: *1 { a: 0 }
+  }
+  Layer: 0 {
+   Version: 100
+   LayerElement: {
+    Type: "LayerElementUV"
+    TypedIndex: 0
+   }
+   LayerElement: {
+    Type: "LayerElementMaterial"
+    TypedIndex: 0
+   }
+  }
+ }
+ Model: 102, "Model::BucketGate", "Mesh" {
+  Version: 232
+  Shading: T
+  Culling: "CullingOff"
+ }
+ Material: 103, "Material::Orange", "" {
+  Version: 102
+  ShadingModel: "lambert"
+  Properties70: {
+   P: "DiffuseColor", "Color", "", "A",0.8117647058823529,0.30980392156862746,0.12549019607843137
+  }
+ }
+}
+Connections: {
+ C: "OO",101,102
+ C: "OO",103,102
+ C: "OO",102,0
+}

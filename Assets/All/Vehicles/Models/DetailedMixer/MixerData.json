@@ -1,0 +1,212 @@
+{
+  "materials": [
+    {
+      "name": "black_iron",
+      "texture": "00.png",
+      "metallic": 0.6499999761581421,
+      "smoothness": 0.5200000107288361,
+      "scale": [
+        5.55555534362793,
+        5.55555534362793
+      ],
+      "offset": [
+        0,
+        -4.55555534362793
+      ]
+    },
+    {
+      "name": "lamp_red",
+      "texture": "01.png",
+      "metallic": 0,
+      "smoothness": 0.9149999991059303,
+      "scale": [
+        10,
+        10
+      ],
+      "offset": [
+        0,
+        -9
+      ]
+    },
+    {
+      "name": "lamp_amber",
+      "texture": "02.png",
+      "metallic": 0,
+      "smoothness": 0.9149999991059303,
+      "scale": [
+        10,
+        10
+      ],
+      "offset": [
+        0,
+        -9
+      ]
+    },
+    {
+      "name": "aluminium",
+      "texture": "03.png",
+      "metallic": 0.9200000166893005,
+      "smoothness": 0.6899999976158142,
+      "scale": [
+        6.25,
+        6.25
+      ],
+      "offset": [
+        0,
+        -5.25
+      ]
+    },
+    {
+      "name": "tyre_rubber",
+      "texture": "04.png",
+      "metallic": 0,
+      "smoothness": 0.2200000286102295,
+      "scale": [
+        8.333333015441895,
+        8.333333015441895
+      ],
+      "offset": [
+        0,
+        -7.3333330154418945
+      ]
+    },
+    {
+      "name": "polished_steel",
+      "texture": "05.png",
+      "metallic": 0.9399999976158142,
+      "smoothness": 0.7699999958276749,
+      "scale": [
+        6.666666507720947,
+        6.666666507720947
+      ],
+      "offset": [
+        0,
+        -5.666666507720947
+      ]
+    },
+    {
+      "name": "glass",
+      "texture": "06.png",
+      "metallic": 0,
+      "smoothness": 0.9600000008940697,
+      "scale": [
+        5,
+        5
+      ],
+      "offset": [
+        0,
+        -4
+      ]
+    },
+    {
+      "name": "leather_black",
+      "texture": "07.png",
+      "metallic": 0,
+      "smoothness": 0.4599999785423279,
+      "scale": [
+        5.55555534362793,
+        5.55555534362793
+      ],
+      "offset": [
+        0,
+        -4.55555534362793
+      ]
+    },
+    {
+      "name": "yellow_paint",
+      "texture": "08.png",
+      "metallic": 0.029999999329447746,
+      "smoothness": 0.6299999952316284,
+      "scale": [
+        5.55555534362793,
+        5.55555534362793
+      ],
+      "offset": [
+        0,
+        -4.55555534362793
+      ]
+    },
+    {
+      "name": "brass",
+      "texture": "09.png",
+      "metallic": 0.8600000143051147,
+      "smoothness": 0.7299999892711639,
+      "scale": [
+        6.666666507720947,
+        6.666666507720947
+      ],
+      "offset": [
+        0,
+        -5.666666507720947
+      ]
+    },
+    {
+      "name": "blue_paint",
+      "texture": "10.png",
+      "metallic": 0.029999999329447746,
+      "smoothness": 0.6299999952316284,
+      "scale": [
+        5.55555534362793,
+        5.55555534362793
+      ],
+      "offset": [
+        0,
+        -4.55555534362793
+      ]
+    },
+    {
+      "name": "white_paint",
+      "texture": "11.png",
+      "metallic": 0.029999999329447746,
+      "smoothness": 0.6299999952316284,
+      "scale": [
+        5.55555534362793,
+        5.55555534362793
+      ],
+      "offset": [
+        0,
+        -4.55555534362793
+      ]
+    },
+    {
+      "name": "lamp_clear",
+      "texture": "12.png",
+      "metallic": 0,
+      "smoothness": 0.9450000002980232,
+      "scale": [
+        10,
+        10
+      ],
+      "offset": [
+        0,
+        -9
+      ]
+    }
+  ],
+  "groups": [
+    "Lights",
+    "Chassis",
+    "Wheel_1_left",
+    "Wheel_1_right",
+    "Wheel_2_left",
+    "Wheel_2_right",
+    "Wheel_3_left",
+    "Wheel_3_right",
+    "Cab",
+    "Chute",
+    "CabTrim",
+    "Drum",
+    "AccessLadder"
+  ],
+  "drumPivot": [
+    0,
+    2.879,
+    -2.829
+  ],
+  "drumAngle": 16.534837857345156,
+  "chutePivot": [
+    0,
+    1.975,
+    -3.26
+  ]
+}
