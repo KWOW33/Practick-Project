@@ -1,0 +1,334 @@
+{
+  "items": [
+    {
+      "zone": "Monolith",
+      "name": "CP_Monolith_Armature_Bundle",
+      "label": "Пачка арматуры",
+      "length": 4,
+      "x": -41,
+      "z": 4,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Monolith",
+      "name": "CP_Monolith_Concrete_Slab",
+      "label": "Плита перекрытия",
+      "length": 4,
+      "x": -44,
+      "z": 10,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Monolith",
+      "name": "CP_Monolith_Metal_Scaffolding",
+      "label": "Рамные леса",
+      "length": 5,
+      "x": -37,
+      "z": 16,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Monolith",
+      "name": "CP_Monolith_Construction_Mesh",
+      "label": "Арматурная сетка",
+      "length": 3,
+      "x": -37,
+      "z": 8,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Storage",
+      "name": "CP_Storage_Warehouse_Shelf",
+      "label": "Складской стеллаж",
+      "length": 3,
+      "x": -28,
+      "z": -16,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Storage",
+      "name": "CP_Storage_Metal_Pallet",
+      "label": "Металлический поддон",
+      "length": 2,
+      "x": -33,
+      "z": -23,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Storage",
+      "name": "CP_Storage_Wooden_Pallet",
+      "label": "Деревянный поддон",
+      "length": 2,
+      "x": -30,
+      "z": -23,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Storage",
+      "name": "CP_Storage_Coil_Of_Cable",
+      "label": "Бухта кабеля",
+      "length": 1.8,
+      "x": -39,
+      "z": -22,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Storage",
+      "name": "CP_Storage_Wooden_Boards",
+      "label": "Пачка досок",
+      "length": 2.5,
+      "x": -20,
+      "z": -25,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Storage",
+      "name": "CP_Storage_Metal_Pipe",
+      "label": "Стальные трубы",
+      "length": 3,
+      "x": -21,
+      "z": -25,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Storage",
+      "name": "CP_Storage_Concrete_Blocks",
+      "label": "Блоки",
+      "length": 2,
+      "x": -42,
+      "z": -24,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Workshop",
+      "name": "CP_Workshop_Electric_Circular_Saw",
+      "label": "Станок резки - заготовка",
+      "length": 2,
+      "x": -20,
+      "z": 0,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Workshop",
+      "name": "CP_Workshop_Metal_Beam",
+      "label": "Металлические заготовки",
+      "length": 3,
+      "x": -24,
+      "z": 0,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Workshop",
+      "name": "CP_Workshop_Metal_Scaffolding",
+      "label": "Леса цеха",
+      "length": 4,
+      "x": -26,
+      "z": -3,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "SiteAccess",
+      "name": "CP_SiteAccess_Security_Booth",
+      "label": "Будка охраны",
+      "length": 4,
+      "x": -11,
+      "z": -37,
+      "yaw": 90,
+      "inMain": true
+    },
+    {
+      "zone": "SiteAccess",
+      "name": "CP_SiteAccess_Construction_Site_Sign",
+      "label": "Информационный щит",
+      "length": 2.6,
+      "x": 10,
+      "z": -41,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "SiteAccess",
+      "name": "CP_SiteAccess_Danger_Sign",
+      "label": "Знак опасная зона",
+      "length": 1.7,
+      "x": -18,
+      "z": -42,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "SiteAccess",
+      "name": "CP_SiteAccess_No_Entry_Sign",
+      "label": "Знак проход запрещён",
+      "length": 1.7,
+      "x": -14,
+      "z": -42,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "SiteAccess",
+      "name": "CP_SiteAccess_Work_Light_1",
+      "label": "Строительный прожектор",
+      "length": 2,
+      "x": -14,
+      "z": -38,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Roadworks",
+      "name": "CP_Roadworks_Concrete_Barrier",
+      "label": "Дорожный барьер",
+      "length": 3,
+      "x": 18,
+      "z": -7,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Roadworks",
+      "name": "CP_Roadworks_Traffic_Cone",
+      "label": "Дорожный конус",
+      "length": 0.8,
+      "x": 17,
+      "z": -20,
+      "yaw": 0,
+      "inMain": false
+    },
+    {
+      "zone": "Roadworks",
+      "name": "CP_Roadworks_Piles_of_crushed_stone",
+      "label": "Щебень",
+      "length": 3,
+      "x": 39,
+      "z": -23,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Roadworks",
+      "name": "CP_Roadworks_Wheelbarrow",
+      "label": "Тачка",
+      "length": 1.8,
+      "x": 24,
+      "z": -24,
+      "yaw": 40,
+      "inMain": true
+    },
+    {
+      "zone": "Camp",
+      "name": "CP_Camp_Bench",
+      "label": "Скамья",
+      "length": 2.2,
+      "x": 27,
+      "z": 16,
+      "yaw": 90,
+      "inMain": true
+    },
+    {
+      "zone": "Camp",
+      "name": "CP_Camp_Metal_Barrel",
+      "label": "Бочка",
+      "length": 1.2,
+      "x": 33,
+      "z": 17,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Camp",
+      "name": "CP_Camp_Construction_Site_Container",
+      "label": "Хозяйственный контейнер",
+      "length": 4,
+      "x": 39,
+      "z": 17,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Tools",
+      "name": "CP_Tools_Hammer",
+      "label": "Молоток",
+      "length": 0.48,
+      "x": 21,
+      "z": 16,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Tools",
+      "name": "CP_Tools_Construction_Roulette",
+      "label": "Рулетка",
+      "length": 0.18,
+      "x": 23,
+      "z": 16,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Tools",
+      "name": "CP_Tools_Spirit_Level",
+      "label": "Строительный уровень",
+      "length": 1,
+      "x": 25,
+      "z": 16,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Tools",
+      "name": "CP_Tools_Pliers",
+      "label": "Плоскогубцы",
+      "length": 0.24,
+      "x": 27,
+      "z": 16,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Infrastructure",
+      "name": "CP_Infrastructure_Metal_Barrier",
+      "label": "Сигнальное ограждение",
+      "length": 2,
+      "x": 25,
+      "z": -6,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Infrastructure",
+      "name": "CP_Infrastructure_Wooden_Shield",
+      "label": "Деревянный настил",
+      "length": 3,
+      "x": 16,
+      "z": 13,
+      "yaw": 0,
+      "inMain": true
+    },
+    {
+      "zone": "Infrastructure",
+      "name": "CP_Infrastructure_Construction_Site_Container",
+      "label": "Контейнер",
+      "length": 4,
+      "x": 45,
+      "z": 9,
+      "yaw": 0,
+      "inMain": true
+    }
+  ]
+}

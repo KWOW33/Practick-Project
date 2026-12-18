@@ -1,0 +1,62 @@
+{
+  "materials": [
+    {
+      "name": "Dots Stroke",
+      "albedo": ""
+    },
+    {
+      "name": "Material",
+      "albedo": "dirty_yellow_metal.jpg"
+    },
+    {
+      "name": "Material.001",
+      "albedo": "dirty_bright_blue_metal.jpg"
+    },
+    {
+      "name": "Material.002",
+      "albedo": "dirty_grey_metal.jpg"
+    },
+    {
+      "name": "Material.003",
+      "albedo": "concrete.jpg"
+    },
+    {
+      "name": "Material.004",
+      "albedo": "",
+      "color": "#0A0A0A"
+    },
+    {
+      "name": "Material.005",
+      "albedo": "",
+      "color": "#CCCCCC"
+    },
+    {
+      "name": "Material.006",
+      "albedo": "dirty_red_metal.jpg"
+    },
+    {
+      "name": "Material.007",
+      "albedo": "dirty_dark_metal.jpg"
+    },
+    {
+      "name": "Material.008",
+      "albedo": "dirty_dark_metal.jpg"
+    },
+    {
+      "name": "Material.009",
+      "albedo": "dirty_red_metal.jpg"
+    },
+    {
+      "name": "Material.010",
+      "albedo": "concrete.jpg"
+    },
+    {
+      "name": "Material.011",
+      "albedo": "dirty_grey_metal.jpg"
+    },
+    {
+      "name": "Material.012",
+      "albedo": "cables.jpg"
+    }
+  ]
+}

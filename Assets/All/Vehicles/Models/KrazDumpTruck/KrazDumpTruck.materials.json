@@ -1,0 +1,128 @@
+{
+  "materials": [
+    {
+      "name": "Material.008",
+      "albedo": "arrow.png"
+    },
+    {
+      "name": "Material.001",
+      "albedo": "base_frame.png"
+    },
+    {
+      "name": "Material.011",
+      "albedo": "body_orange.png"
+    },
+    {
+      "name": "Material.002",
+      "albedo": "interior.png"
+    },
+    {
+      "name": "Material.007",
+      "albedo": "cab_orange.png"
+    },
+    {
+      "name": "Material.003",
+      "albedo": "dashboard.png"
+    },
+    {
+      "name": "Material",
+      "albedo": "engine.png"
+    },
+    {
+      "name": "Material.005",
+      "albedo": "wheels.png"
+    },
+    {
+      "name": "Material.006",
+      "albedo": "wheels.png"
+    },
+    {
+      "name": "sticker",
+      "albedo": "accesories.png"
+    },
+    {
+      "name": "flags",
+      "albedo": "accesories.png"
+    },
+    {
+      "name": "Blank_Unmarked_Plate",
+      "albedo": ""
+    },
+    {
+      "name": "Material.009",
+      "albedo": "lights.png"
+    },
+    {
+      "name": "rubber.001",
+      "albedo": "windows.png"
+    },
+    {
+      "name": "glass",
+      "albedo": "windows.png"
+    },
+    {
+      "name": "glass.001",
+      "albedo": "windows.png"
+    },
+    {
+      "name": "metal",
+      "albedo": "mirrors.png"
+    },
+    {
+      "name": "mirrors",
+      "albedo": "mirrors.png"
+    },
+    {
+      "name": "Material.028",
+      "albedo": "accesories.png"
+    },
+    {
+      "name": "Material.027",
+      "albedo": "accesories.png"
+    },
+    {
+      "name": "Material.015",
+      "albedo": "accesories.png"
+    },
+    {
+      "name": "Material.014",
+      "albedo": "accesories.png"
+    },
+    {
+      "name": "Material.013",
+      "albedo": "lights.png"
+    },
+    {
+      "name": "rubber.002",
+      "albedo": "windows.png"
+    },
+    {
+      "name": "glass.004",
+      "albedo": "windows.png"
+    },
+    {
+      "name": "glass.002",
+      "albedo": "windows.png"
+    },
+    {
+      "name": "Material.010",
+      "albedo": "lights.png"
+    },
+    {
+      "name": "Material.004",
+      "albedo": "steering_wheel.png"
+    },
+    {
+      "name": "Material.029",
+      "albedo": "accesories.png"
+    },
+    {
+      "name": "rubber",
+      "albedo": "windows.png"
+    },
+    {
+      "name": "glass.003",
+      "albedo": "windows.png"
+    }
+  ]
+}
